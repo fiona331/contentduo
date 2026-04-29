@@ -1,0 +1,13 @@
+{
+  "name": "contentduo",
+  "version": "0.1.0",
+  "description": "A choreographed SEO + AEO + content workflow for Claude Code. Five specialist skills hand off to each other through human-in-the-loop gates, optimized for getting cited in ChatGPT, Perplexity, Claude, and Gemini. B2B SaaS by default, profile-swappable.",
+  "author": {
+    "name": "Fiona",
+    "url": "https://github.com/fiona331"
+  },
+  "homepage": "https://github.com/fiona331/contentduo",
+  "repository": "https://github.com/fiona331/contentduo",
+  "license": "MIT",
+  "keywords": ["seo", "aeo", "geo", "content", "marketing", "claude-code", "agents", "skills", "orchestration"]
+}

@@ -1,0 +1,15 @@
+.DS_Store
+*.swp
+*.swo
+.env
+.env.local
+node_modules/
+__pycache__/
+*.pyc
+
+# Generated content (the plugin writes here at runtime)
+content/
+
+# Local context files (user-specific, not committed by default)
+content-context.md
+voice.md
